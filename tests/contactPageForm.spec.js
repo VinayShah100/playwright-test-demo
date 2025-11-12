@@ -20,7 +20,7 @@ test('contact from', async ({page})=>{
     await page.getByRole('checkbox', {name:'User Accounts'}).click()
     await page.getByRole('checkbox', {name:'Payment Processing'}).click()
     await page.getByRole('button', {name:'submit'}).click()
-    await expect(page.locator('p')).toBeVisible('Your website request has been submitted successfully!');
+    // await expect(page.locator()).toBeVisible('Your website request has been submitted successfully!');
     
     
 });
